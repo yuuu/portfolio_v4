@@ -25,7 +25,7 @@ git_source(:codeberg) { "https://codeberg.org/#{_1}.git" }
 
 # If you need to upgrade/switch Bridgetown versions, change the line below
 # and then run `bundle update bridgetown`
-gem "bridgetown", "~> 2.2.2"
+gem "bridgetown", "~> 2.2.3"
 
 # Uncomment to add file-based dynamic routing to your project:
 # gem "bridgetown-routes", "~> 2.2.2"
@@ -44,7 +44,7 @@ gem "bridgetown-feed", "~> 4.0"
 
 # Used by lib/fetchers to pull in Zenn/Qiita/SpeakerDeck/Fusic/Hatena content at build time
 gem "bridgetown-builder", "~> 2.2"
-gem "faraday", "~> 2.15"
+gem "faraday", "~> 2.17"
 gem "faraday-retry", "~> 2.0"
 gem "sanitize", "~> 7.0"
 gem "rss", "~> 0.3"
